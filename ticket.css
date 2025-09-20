@@ -1,0 +1,187 @@
+
+.ticket-card{
+    width: 600px;
+    display: flex;
+    position: relative;
+    /* background-color: blue; */
+    height: 300px;
+    background: url(assets/images/pattern-ticket.svg);
+    background-repeat: no-repeat;
+}
+.pattern-line{
+    position: relative;
+}
+h1{
+    font-size: 40px;
+}
+ p{
+    margin-bottom: 50px;
+    font-size: 20px;
+}
+#email-span{
+    color: red;
+}
+#name{
+    background-image: linear-gradient(to right, red, pink, white);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.ticket-card img{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 300px;
+    border-radius: 5px;
+}
+.date{
+    margin: 70px 0px 0px 90px;
+    height: 50px;
+}
+.ticket-img{
+    position: absolute;
+    bottom: 0px;
+    margin: 0px;
+    /* background-color: blue; */
+    width: 100%;
+    height: 100px;
+    margin-bottom: 30px;
+}
+.git img{
+    width: 10px;
+}
+.card-name{
+    margin-left: 80px;
+    font-family: "Incon-Regular";
+    margin-bottom: 5px;
+}
+.git-username{
+    position: absolute;
+    margin: 0px 0px 0px 20px;
+    left: 0px;
+    font-size: 15px;
+
+}
+.ticket-img img{
+    width: 50px;
+}
+.git-icon{
+    display: flex;
+    position: absolute;
+    align-items: center;
+    width: 10px;
+    bottom: 0px;
+    margin-bottom: 30px;
+    margin-left: 80px;
+}
+.random{
+    position: absolute;
+    right: 0px;
+    rotate: 90deg;
+    margin-top: 120px;
+    margin-right: 40px;
+    color: rgb(155, 159, 163);
+
+}
+@media only screen and (max-width: 600px){
+    #form-container{
+        background: url(assets/images/pattern-lines.svg);
+    }
+    #subform-container{
+
+    /* background-color: pink; */
+    width: 450px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    }
+
+    .ticket-card{
+    width: 90%;
+    margin-left: 0px;
+    display: flex;
+    position: relative;
+    /* background-color: blue; */
+    height: 200px;
+    background: url(assets/images/pattern-ticket.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 0px 10px 0px 10px;
+    }
+    h1{
+    font-size: 40px;
+    }
+    p{
+        margin-bottom: 50px;
+        font-size: 20px;
+    }
+    .ticket-card img{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 150px;
+    border-radius: 5px;
+    }
+    .date{
+        margin: 45px 0px 0px 50px;
+        height: 20px;
+        font-size: 10px;
+    }
+    .ticket-img{
+        position: absolute;
+        bottom: 0px;
+        margin: 0px;
+        /* background-color: blue; */
+        width: 100%;
+        height: 90px;
+        margin-bottom: 30px;
+    }
+    .ticket-img img{
+    width: 40px;
+
+    }
+
+    .card-name{
+    margin-left: 80px;
+    font-family: "Incon-Regular";
+    margin-bottom: 5px;
+    margin-top: 25px;
+    font-size: 15px;
+    }
+    .git-username{
+    position: absolute;
+    margin: 0px 0px 0px 20px;
+    left: 0px;
+    font-size: 15px;
+
+    }
+    .ticket-img img{
+        width: 50px;
+    }
+    .git-icon{
+        display: flex;
+        position: absolute;
+        align-items: center;
+        width: 10px;
+        bottom: 0px;
+        margin-bottom: 30px;
+        margin-left: 80px;
+    }
+    .random{
+    position: absolute;
+    right: 0px;
+    rotate: 90deg;
+    margin-top: 70px;
+    margin-right: 20px;
+    color: rgb(155, 159, 163);
+
+    }
+}

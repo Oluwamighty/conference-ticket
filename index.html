@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Conference ticket generator</title>
+  <link rel="stylesheet" href="style.css">
+
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+  </style>
+</head>
+<body>
+    <!-- <img class="pattern-lines" src="assets/images/pattern-lines.svg" alt=""> -->
+    <img class="line-top" src="assets/images/pattern-squiggly-line-top.svg" alt="">
+    <img class="line-bottom" src="assets/images/pattern-squiggly-line-bottom-desktop.svg" alt="">
+  <div id="form-container">
+    <div id="subform-container">
+      <img class="logo" src="assets/images/logo-full.svg" alt="">
+      <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+      <p>Secure your spot at next year's biggest coding conference.</p>
+      <form class="conf-form" id="form" action="success.html" method="GET">
+        <div class="field-container">
+          <label class="label" for="">Upload Avatar</label>
+          <label class="drop-area" for="avatar">
+            <input id="avatar" type="file" name="image" max-size="500KB" accept=".png, .jpeg" hidden>
+            <div class="img-div">
+              <div class="img-view">
+                <img class="avatar-image" src="assets/images/icon-upload.svg" alt="">
+              </div>
+            </div>
+            <p class="drag">Drag and drop or Click to upload</p>
+          </label>
+          <span class="validation-message"></span>
+          <span class="message">Upload your photo (JPG, PNG max-size:500KB)</span>
+
+          <span class="error-message" id="avatar-error"></span>
+          <label class="label" for="fname">Full Name</label>
+          <input class="entry" id="fname" type="text">
+          <label class="label" for="email">Email Address</label>
+          <input class="entry" id="email" type="email" placeholder="example@email.com" required>
+          <span class="error-message" id="email-error"></span>
+          <label class="label" for="git-username">GitHub Username</label>
+          <input class="entry" id="git-username" type="text" placeholder="@yourusername">
+          <button class="btn" type="submit">Generate My Ticket</button>
+        </div>
+      </form>
+    </div>
+      
+  </div>  
+
+
+  <!-- Form starts -->  
+
+
+
+  <!-- Form ends -->
+
+  <!-- Generated tickets starts -->
+
+  <!-- Congrats, Full Name! Your ticket is ready.
+
+  We've emailed your ticket to Email Address and will send updates in the run up to the event.
+
+  Coding Conf
+  Jan 31, 2025 / Austin, TX -->
+
+  <!-- Generated tickets ends -->
+  
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+@font-face {
+    font-family: "Incon-Bold";
+    src: url(assets/fonts/static/Inconsolata-Bold.ttf);
+}
+@font-face {
+    font-family: "Incon-ExtraBold";
+    src: url(assets/fonts/static/Inconsolata-ExtraBold.ttf);
+}
+@font-face {
+    font-family: "Incon-Medium";
+    src: url(assets/fonts/static/Inconsolata-Medium.ttf);
+}
+@font-face {
+    font-family: "Incon-Regular";
+    src: url(assets/fonts/static/Inconsolata-Regular.ttf);
+}
+@font-face {
+    font-family: "Incon";
+    src: url(assets/fonts/Inconsolata-VariableFont_wdth\,wght.ttf);
+}
+body{
+    background: url(assets/images/background-desktop.png);
+    background-size: cover;
+    color: white;
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    margin: 0px;
+    text-align: center;
+    font-size: 100px;
+    font-family: "Incon", sans-serif;
+    font-size: 30px;
+}
+p{
+    text-align: center;
+    font-size: 15px;
+    font-family: "Incon-Regular";
+    color: rgb(168, 170, 171);
+}
+.label{
+    font-family: "Incon-Regular";
+    margin-bottom: 10px;
+}
+.logo{
+    margin-bottom: 30px;
+}
+#form-container{
+    background: url(assets/images/pattern-lines.svg);
+    /* margin: 10px 10px; */
+    width: 100%;
+    height: 100vh;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#subform-container{
+
+    /* background-color: pink; */
+    width: 450px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.field-container{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    width: 100%;
+}
+.pattern-lines{
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+}
+.line-top{
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.line-bottom{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    margin: 0px;
+    width: 550px;
+}
+.conf-form{
+    width: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.drop-area{
+    height: 130px;
+    background: rgba(101, 101, 101, 0.29);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px dashed white;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.img-div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.img-view{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: hsla(240, 1%, 30%, 0.445);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+.img-view img{
+    width: 30px;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    
+    
+}
+.entry{
+    display: block;
+    margin-bottom: 10px;
+}
+input{
+    position: relative;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 20px;
+    padding: 5px;
+    color: white;
+}
+.btn{
+    width: 100%;
+    font-family: "Incon-Bold";
+    background-color:hsl(7, 71%, 60%);
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.drag{
+    text-align: center;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    gap: 10px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+.card-btn{
+    padding: 8px;
+    background-color:hsla(240, 3%, 31%, 0.342);
+    border-radius: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.message{
+    font-size: 0.9em;
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-family: "Incon-Regular", sans-serif;
+    font-size: 8px;
+    color: rgb(181, 181, 181);
+}
+.validation-message {
+    color: red;
+    font-size: 0.7em;
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+/* #success-body{
+    background: url(assets/images/background-desktop.png);
+} */
+/* #ticket-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+} */
+.ticket-details{
+    background-color: blue;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.generated-card{
+    background: url(assets/images/pattern-ticket.svg);
+    background-size: cover;
+    background-position: absolute;
+    width: 100%;
+    height: 350px;
+}
+/* .attribution {
+    width: 100%;
+    position: absolute;
+    bottom: 0; 
+    font-size: 11px; 
+    text-align: center;
+    background-color: aqua; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+} */
+
+@media only screen and (max-width: 600px){
+    html, body{
+        overflow: hidden;
+    }
+    body{
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    #form-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .pattern-lines{
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    /* margin-left: 5px; */
+    }
+    .line-top{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100px;
+    }
+    .line-bottom{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    margin: 0px;
+    width: 100px;
+    }
+    .conf-form{
+    width: 270px;
+    margin: 0px 25px;
+    margin-left: 15px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    }
+    .logo{
+    margin-top: 0px;
+    margin-bottom: 30px;
+    }
+    p{
+
+    font-size: 20px;
+    }
+    .drag{
+    text-align: center;
+    font-size: 14px;
+    }
+}
